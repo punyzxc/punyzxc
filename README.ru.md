@@ -1,13 +1,3 @@
-<p><picture><img src="assets/name-ru.svg" width="100%" align="top" alt="PUNY. Дамекер Актанов"></picture><a href="https://caliginous-ochre.vercel.app/"><img src="assets/team-ru.svg" width="100%" align="top" alt="Caliginous: команда для хакатонов"></a><a href="https://oquvia.vercel.app/"><img src="assets/oquvia-ru.svg" width="100%" align="top" alt="OQUVIA: урок начинается со снимка из космоса"></a><a href="https://caliginous-ochre.vercel.app/work/hackfound/"><img src="assets/hackfound-ru.svg" width="100%" align="top" alt="HackFound: найти хакатон и команду"></a><a href="https://caliginous-ochre.vercel.app/work/matstat-lab/"><img src="assets/matstat-ru.svg" width="100%" align="top" alt="MatStat Lab: статистику можно трогать"></a><a href="https://github.com/punyzxc/together"><img src="assets/together-ru.svg" width="100%" align="top" alt="Together: камеры звонка на свободе"></a><a href="https://t.me/pvnyz"><img src="assets/write-ru.svg" width="100%" align="top" alt="@pvnyz, телеграм"></a></p>
+<p><a href="https://caliginous-ochre.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/eye.svg"><img src="assets/eye.svg" width="100%" align="top" alt="Caliginous"></picture></a><a href="https://t.me/pvnyz"><img src="assets/puny-1.svg" width="50%" align="top" alt="Puny, Dameker Aktanov, @pvnyz"></a><a href="https://oquvia.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/oquvia-ru.svg"><img src="assets/oquvia-ru.svg" width="50%" align="top" alt="OQUVIA: уроки из космоса"></picture></a><a href="https://t.me/pvnyz"><img src="assets/puny-2.svg" width="50%" align="top" alt=""></a><a href="https://caliginous-ochre.vercel.app/work/hackfound/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/hackfound-ru.svg"><img src="assets/hackfound-ru.svg" width="50%" align="top" alt="HackFound: найди свою команду"></picture></a><a href="https://t.me/pvnyz"><img src="assets/puny-3.svg" width="50%" align="top" alt=""></a><a href="https://caliginous-ochre.vercel.app/work/matstat-lab/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/matstat-ru.svg"><img src="assets/matstat-ru.svg" width="50%" align="top" alt="MatStat Lab: потрогай статистику"></picture></a><a href="https://t.me/pvnyz"><img src="assets/puny-4.svg" width="50%" align="top" alt=""></a><a href="https://github.com/punyzxc/together"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/together-ru.svg"><img src="assets/together-ru.svg" width="50%" align="top" alt="Together: камеры на свободе"></picture></a></p>
 
-Каждый изгиб нажимается и ведёт к проекту.
-
-<details>
-<summary>Как сделана эта страница</summary>
-<br>
-
-Металл это сцена Blender, написанная на Python: [разметка и слова](src/page.py), [металл](src/metal.py), [нарезка](src/compose.py). Картинка одна, просто разрезана на куски. В ней спрятаны ещё три маленьких лица Caliginous.
-
-</details>
-
-<sub>[In English](README.md)</sub>
+<sub><a href="README.md">In English</a> · <a href="src/build.py">как это сделано</a></sub>

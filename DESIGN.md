@@ -1,22 +1,21 @@
 # Design
 
-**Idea.** One line of black liquid metal pours out of the Y in PUNY and runs through the projects. A name stands on each bend and is mirrored in it; what the project is for lies under it in a few words. The page is one picture, cut only so that every bend can be clicked.
-
-**The bends mean something.** At OQUVIA the stream splits in two arms, like the river a lesson there starts from. At HackFound it gathers into a ring. At Together drops come loose and hang free.
+**Idea.** An eye that looks at what I make. It turns to each project, the project lights up, and now and then it blinks. The whole profile fits on one screen.
 
 **Rules**
-- A name and one short line per project. No headings, cards or captions.
-- Every word is 3D and lit by the same scene. No flat text over the render.
-- The Caliginous sign is the real one, only extruded.
-- PUNY and the contact are black; the words are silver, so they read first. Colour comes only from the light: blue on the left, red on the right.
+- One picture, one name, one short line per project.
+- Few flat inks and ordered dots between them. The palette is black, cream and amber; blood red stays in the skin.
+- The Caliginous sign is the pupil. Its shape is not changed.
+- Every part is a link: the eye, the name, each project.
 
-**Motion.** A light sweeps the letters, then a glint runs down the whole stream. All pieces share one 15 s clock. It stops with "reduce motion".
+**Motion.** The gaze and the rows share one 10 s clock. The lids have two clocks of their own, 13.7 s and 31.1 s, so the blinks fall at uneven moments and the pattern repeats only after 71 minutes. With "reduce motion" the still pictures from `assets/still` are shown.
+
+**Joints.** The page is cut into pieces so that each can be a link. Browsers soften the edges of pictures, so every piece has several coats of the same black behind it and no light line shows between them.
+
+**Weight.** About 140 KB for a visitor. No scripts, external requests or Actions.
 
 **Rebuild**
 
-    python src/page.py en                   # Blender 5.2, set BLENDER if it is not the Steam copy
-    python src/page.py ru
-    python src/page.py en --sweep --draft   # light passes for the first piece, only if PUNY changes
-    python src/compose.py                   # cuts, glints, both READMEs
+    python src/build.py
 
-Words live in `NAMES` and `WORDS` in `src/page.py` (render again after a change), links in `src/compose.py`, the text below the picture in `src/text.*.md`. Needs Python with numpy, opencv, Pillow, fontTools and brotli. No external requests, scripts or Actions.
+Words, links and timing are at the top of the file. Needs Python with numpy, opencv, Pillow and fontTools. The letters are outlines of Cascadia Mono and Sitka from Windows (`FONTS` points to another folder); the font files are not included.
